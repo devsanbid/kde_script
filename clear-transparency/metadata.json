@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "user@localhost",
+                "Name": "sanbid"
+            }
+        ],
+        "Description": "Transparent application windows with configurable opacity and background blur (frosted glass). Keeps text readable with soft transparency.",
+        "Icon": "preferences-desktop-theme",
+        "Id": "clear-transparency",
+        "License": "MIT",
+        "Name": "Clear Transparency",
+        "Version": "1.1.0"
+    },
+    "X-Plasma-API": "declarativescript",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted"
+}

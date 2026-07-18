@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "user@localhost",
+                "Name": "sanbid"
+            }
+        ],
+        "Description": "Keeps a hidden Private virtual desktop and parks Chromium keep-alive windows there so they never appear on your active workspace.",
+        "Icon": "preferences-desktop-virtual",
+        "Id": "private-workspace",
+        "License": "MIT",
+        "Name": "Private Workspace (Chromium)",
+        "Version": "1.2.0"
+    },
+    "X-Plasma-API": "declarativescript",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted"
+}

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="">
+        <entry name="activeOpacity" type="Int">
+            <label>Opacity for the active (focused) window, in percent</label>
+            <default>90</default>
+            <min>20</min>
+            <max>100</max>
+        </entry>
+        <entry name="inactiveOpacity" type="Int">
+            <label>Opacity for inactive windows, in percent</label>
+            <default>80</default>
+            <min>20</min>
+            <max>100</max>
+        </entry>
+        <entry name="enableBlur" type="Bool">
+            <label>Enable background blur (frosted glass)</label>
+            <default>true</default>
+        </entry>
+        <entry name="blurStrength" type="Int">
+            <label>Blur strength (0–15)</label>
+            <default>10</default>
+            <min>0</min>
+            <max>15</max>
+        </entry>
+        <entry name="noiseStrength" type="Int">
+            <label>Noise strength (0–15)</label>
+            <default>3</default>
+            <min>0</min>
+            <max>15</max>
+        </entry>
+        <entry name="preferForceBlur" type="Bool">
+            <label>Prefer Better Blur / forceblur when installed (recommended on Wayland)</label>
+            <default>true</default>
+        </entry>
+        <entry name="forceBlurAll" type="Bool">
+            <label>Force-blur all normal windows (Better Blur only)</label>
+            <default>true</default>
+        </entry>
+        <entry name="applyToDialogs" type="Bool">
+            <label>Also apply transparency to dialog windows (menus/popups are never faded)</label>
+            <default>false</default>
+        </entry>
+        <entry name="skipFloating" type="Bool">
+            <label>Keep floating windows fully opaque (Krohnkite / float toggle)</label>
+            <default>true</default>
+        </entry>
+        <entry name="skipFullscreen" type="Bool">
+            <label>Keep fullscreen windows fully opaque (game, video, etc.)</label>
+            <default>true</default>
+        </entry>
+        <entry name="skipMaximized" type="Bool">
+            <label>Keep maximized windows fully opaque</label>
+            <default>false</default>
+        </entry>
+        <entry name="excludeList" type="String">
+            <label>Comma-separated list of window classes to exclude (e.g. mpv, vlc, steam, firefox)</label>
+            <default>mpv,vlc,steam,org.kde.spectacle,org.kde.krunner</default>
+        </entry>
+    </group>
+</kcfg>

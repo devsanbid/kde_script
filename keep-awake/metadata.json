@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "user@localhost",
+                "Name": "sanbid"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Panel toggle to keep the screen and system awake (prevent sleep / blanking)",
+        "EnabledByDefault": true,
+        "Icon": "brightness-high",
+        "Id": "org.sanbid.keepawake",
+        "License": "MIT",
+        "Name": "Keep Awake",
+        "Version": "1.0.0",
+        "Website": ""
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

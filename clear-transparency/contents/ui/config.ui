@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>KWin::ClearTransparencyConfigForm</class>
+ <widget class="QWidget" name="KWin::ClearTransparencyConfigForm">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>500</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Clear Transparency</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="infoLabel">
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;
+&lt;p&gt;&lt;b&gt;Clear Transparency&lt;/b&gt; fades apps and can enable background blur for a frosted-glass look.&lt;/p&gt;
+&lt;p&gt;Keep opacity high (85–95%) so text stays clear. On Wayland, install &lt;i&gt;Better Blur&lt;/i&gt; (kwin-effects-forceblur) for full force-blur of opaque apps.&lt;/p&gt;
+&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="opacityGroup">
+     <property name="title">
+      <string>Opacity</string>
+     </property>
+     <layout class="QFormLayout" name="formLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="activeOpacityLabel">
+        <property name="text">
+         <string>Active window</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QSpinBox" name="kcfg_activeOpacity">
+        <property name="suffix">
+         <string> %</string>
+        </property>
+        <property name="minimum">
+         <number>20</number>
+        </property>
+        <property name="maximum">
+         <number>100</number>
+        </property>
+        <property name="value">
+         <number>90</number>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="inactiveOpacityLabel">
+        <property name="text">
+         <string>Inactive windows</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QSpinBox" name="kcfg_inactiveOpacity">
+        <property name="suffix">
+         <string> %</string>
+        </property>
+        <property name="minimum">
+         <number>20</number>
+        </property>
+        <property name="maximum">
+         <number>100</number>
+        </property>
+        <property name="value">
+         <number>80</number>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="blurGroup">
+     <property name="title">
+      <string>Blur (frosted glass)</string>
+     </property>
+     <layout class="QFormLayout" name="blurFormLayout">
+      <item row="0" column="0" colspan="2">
+       <widget class="QCheckBox" name="kcfg_enableBlur">
+        <property name="text">
+         <string>Enable background blur</string>
+        </property>
+        <property name="checked">
+         <bool>true</bool>
+        </property>
+        <property name="toolTip">
+         <string>Loads KWin Blur or Better Blur and applies your strength settings.</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="blurStrengthLabel">
+        <property name="text">
+         <string>Blur strength</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QSpinBox" name="kcfg_blurStrength">
+        <property name="minimum">
+         <number>0</number>
+        </property>
+        <property name="maximum">
+         <number>15</number>
+        </property>
+        <property name="value">
+         <number>10</number>
+        </property>
+        <property name="toolTip">
+         <string>How strong the blur is (0 = soft, 15 = strong).</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="noiseStrengthLabel">
+        <property name="text">
+         <string>Noise</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="1">
+       <widget class="QSpinBox" name="kcfg_noiseStrength">
+        <property name="minimum">
+         <number>0</number>
+        </property>
+        <property name="maximum">
+         <number>15</number>
+        </property>
+        <property name="value">
+         <number>3</number>
+        </property>
+        <property name="toolTip">
+         <string>Adds subtle grain so blur banding is less visible.</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0" colspan="2">
+       <widget class="QCheckBox" name="kcfg_preferForceBlur">
+        <property name="text">
+         <string>Prefer Better Blur (forceblur) when available</string>
+        </property>
+        <property name="checked">
+         <bool>true</bool>
+        </property>
+        <property name="toolTip">
+         <string>On Wayland, stock Blur only affects apps that request it. Better Blur can force-blur all windows behind your opacity.</string>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="0" colspan="2">
+       <widget class="QCheckBox" name="kcfg_forceBlurAll">
+        <property name="text">
+         <string>Force-blur all normal windows (Better Blur)</string>
+        </property>
+        <property name="checked">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QGroupBox" name="rulesGroup">
+     <property name="title">
+      <string>Rules</string>
+     </property>
+     <layout class="QVBoxLayout" name="rulesLayout">
+      <item>
+       <widget class="QCheckBox" name="kcfg_applyToDialogs">
+        <property name="text">
+         <string>Apply to dialog windows (menus and popups stay solid either way)</string>
+        </property>
+        <property name="checked">
+         <bool>false</bool>
+        </property>
+        <property name="toolTip">
+         <string>Leave off so file dialogs, alerts, and similar stay fully opaque with no transparency/blur.</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QCheckBox" name="kcfg_skipFloating">
+        <property name="text">
+         <string>Keep floating windows opaque (Krohnkite)</string>
+        </property>
+        <property name="checked">
+         <bool>true</bool>
+        </property>
+        <property name="toolTip">
+         <string>Only tiled windows get transparency. Floating windows (Krohnkite toggle float) stay solid. Requires Krohnkite default layers: tiled=Below, float=Normal/Above.</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QCheckBox" name="kcfg_skipFullscreen">
+        <property name="text">
+         <string>Keep fullscreen windows opaque</string>
+        </property>
+        <property name="checked">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QCheckBox" name="kcfg_skipMaximized">
+        <property name="text">
+         <string>Keep maximized windows opaque</string>
+        </property>
+        <property name="checked">
+         <bool>false</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="excludeLabel">
+        <property name="text">
+         <string>Exclude window classes (comma-separated):</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="kcfg_excludeList">
+        <property name="text">
+         <string>mpv,vlc,steam,org.kde.spectacle,org.kde.krunner</string>
+        </property>
+        <property name="placeholderText">
+         <string>mpv, vlc, firefox, steam</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="shortcutHint">
+     <property name="text">
+      <string>&lt;html&gt;&lt;body&gt;&lt;p&gt;Shortcuts:&lt;br/&gt;
+• Meta+Alt+PageUp / PageDown — opacity&lt;br/&gt;
+• Meta+Alt+T — toggle transparency&lt;br/&gt;
+• Meta+Alt+B — toggle blur&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <spacer name="verticalSpacer">
+     <property name="orientation">
+      <enum>Qt::Vertical</enum>
+     </property>
+     <property name="sizeHint" stdset="0">
+      <size>
+       <width>20</width>
+       <height>8</height>
+      </size>
+     </property>
+    </spacer>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

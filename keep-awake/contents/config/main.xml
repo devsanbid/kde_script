@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="">
+        <entry name="restoreOnStart" type="Bool">
+            <label>If keep-awake was on last time, re-enable after login</label>
+            <default>true</default>
+        </entry>
+        <entry name="wasEnabled" type="Bool">
+            <label>Internal: last enabled state</label>
+            <default>false</default>
+        </entry>
+        <entry name="inhibitSleep" type="Bool">
+            <label>Prevent system sleep/suspend</label>
+            <default>true</default>
+        </entry>
+        <entry name="inhibitScreen" type="Bool">
+            <label>Prevent screen blanking / DPMS off</label>
+            <default>true</default>
+        </entry>
+        <entry name="nudgeIntervalSec" type="Int">
+            <label>Also simulate user activity every N seconds (0 = off)</label>
+            <default>45</default>
+            <min>0</min>
+            <max>600</max>
+        </entry>
+    </group>
+</kcfg>

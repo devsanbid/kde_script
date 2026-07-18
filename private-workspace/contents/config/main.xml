@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="">
+    <entry name="privateDesktopName" type="String">
+      <label>Private desktop name</label>
+      <default>Private</default>
+    </entry>
+    <entry name="matchTitle" type="String">
+      <label>Window title substring to park (Chromium keep-alive)</label>
+      <default>ChromiumPreload</default>
+    </entry>
+    <entry name="matchClasses" type="String">
+      <label>Extra window classes to always park (comma-separated, optional)</label>
+      <default></default>
+    </entry>
+    <entry name="minimizeParked" type="Bool">
+      <label>Minimize parked windows (off = visible on Private)</label>
+      <default>false</default>
+    </entry>
+    <entry name="skipTaskbar" type="Bool">
+      <label>Hide parked windows from taskbar</label>
+      <default>false</default>
+    </entry>
+    <entry name="skipSwitcher" type="Bool">
+      <label>Hide parked windows from Alt+Tab</label>
+      <default>false</default>
+    </entry>
+  </group>
+</kcfg>

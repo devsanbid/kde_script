@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "sanbid"
+            }
+        ],
+        "Category": "Windows and Tasks",
+        "Description": "Desktops 1\u20135 with app icons (no cross-desktop flash).",
+        "Icon": "preferences-desktop-virtual",
+        "Id": "org.sanbid.compactpager5",
+        "License": "GPL-2.0+",
+        "Name": "Compact Pager (1\u20135 + apps)",
+        "Version": "1.3.0",
+        "Website": ""
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPackageStructure": "Plasma/Applet"
+}
